@@ -1,0 +1,44 @@
+# Donne une gemme aleatoire aux nouveaux joueurs (sinon : /gem start)
+give-on-first-join: false
+# Energie de depart de la gemme obtenue (0 a 5)
+start-energy: 3
+
+# Utiliser les modeles du resource pack pour les orbes (biomegems:energy et biomegems:reroll).
+# Laisser false tant que le pack n'a pas ces textures (sinon texture manquante).
+# Sans pack : orbe d'energie = eclat d'echo, orbe de reroll = etoile du Nether.
+custom-models: false
+
+# Energie rendue par une Orbe d'energie
+energy-per-orb: 1
+
+reroll:
+  # true : la nouvelle gemme garde l'energie de l'ancienne ; false : energie = start-energy
+  keep-energy: true
+  # true : la nouvelle gemme est forcement differente de l'ancienne
+  different-gem: true
+
+# Recettes de craft (table de craft, forme). Les lettres de "shape" renvoient a "ingredients".
+# Modifie les materiaux comme tu veux (noms Bukkit : https://jd.papermc.io/paper/org/bukkit/Material.html)
+recipes:
+  energy:
+    enabled: true
+    amount: 1
+    shape:
+      - "GDG"
+      - "DAD"
+      - "GDG"
+    ingredients:
+      G: GOLD_BLOCK
+      D: DIAMOND
+      A: AMETHYST_BLOCK
+  reroll:
+    enabled: true
+    amount: 1
+    shape:
+      - "DAD"
+      - "ANA"
+      - "DAD"
+    ingredients:
+      D: DIAMOND_BLOCK
+      A: AMETHYST_BLOCK
+      N: NETHER_STAR
